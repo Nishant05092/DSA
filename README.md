@@ -250,3 +250,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/035_Top_K_Frequent_Elements/solution.cpp)
 
+
+## 2026-11-29 — #36 Group Anagrams
+
+- **Topic:** String / Hashing
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/036_Group_Anagrams/solution.cpp)
+
