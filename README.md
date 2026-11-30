@@ -257,3 +257,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/036_Group_Anagrams/solution.cpp)
 
+
+## 2026-11-30 — #37 Encode and Decode Strings
+
+- **Topic:** String / Design
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/037_Encode_and_Decode_Strings/solution.cpp)
+
