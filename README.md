@@ -264,3 +264,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/037_Encode_and_Decode_Strings/solution.cpp)
 
+
+## 2026-12-01 — #38 Subarray Sum Equals K
+
+- **Topic:** Prefix Sum / Hashing
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/038_Subarray_Sum_Equals_K/solution.cpp)
+
