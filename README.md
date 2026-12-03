@@ -271,3 +271,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/038_Subarray_Sum_Equals_K/solution.cpp)
 
+
+## 2026-12-03 — #39 Longest Consecutive Sequence
+
+- **Topic:** Array / Hashing
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/039_Longest_Consecutive_Sequence/solution.cpp)
+
