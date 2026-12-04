@@ -278,3 +278,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/039_Longest_Consecutive_Sequence/solution.cpp)
 
+
+## 2026-12-04 — #40 Set Matrix Zeroes
+
+- **Topic:** Matrix
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/040_Set_Matrix_Zeroes/solution.cpp)
+
