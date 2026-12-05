@@ -285,3 +285,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/040_Set_Matrix_Zeroes/solution.cpp)
 
+
+## 2026-12-05 — #41 Spiral Matrix
+
+- **Topic:** Matrix
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/041_Spiral_Matrix/solution.cpp)
+
