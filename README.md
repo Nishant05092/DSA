@@ -292,3 +292,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/041_Spiral_Matrix/solution.cpp)
 
+
+## 2026-12-06 — #42 Rotate Image
+
+- **Topic:** Matrix
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/042_Rotate_Image/solution.cpp)
+
