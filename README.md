@@ -299,3 +299,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/042_Rotate_Image/solution.cpp)
 
+
+## 2026-12-07 — #43 Jump Game
+
+- **Topic:** Greedy
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/043_Jump_Game/solution.cpp)
+
