@@ -306,3 +306,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/043_Jump_Game/solution.cpp)
 
+
+## 2026-12-08 — #44 Jump Game II
+
+- **Topic:** Greedy
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/044_Jump_Game_II/solution.cpp)
+
