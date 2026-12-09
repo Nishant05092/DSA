@@ -313,3 +313,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/044_Jump_Game_II/solution.cpp)
 
+
+## 2026-12-09 — #45 Coin Change
+
+- **Topic:** Dynamic Programming
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/045_Coin_Change/solution.cpp)
+
