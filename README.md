@@ -320,3 +320,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/045_Coin_Change/solution.cpp)
 
+
+## 2026-12-10 — #46 Climbing Stairs
+
+- **Topic:** Dynamic Programming
+- **Difficulty:** Easy
+- **Solution:** [`solution.cpp`](solutions/046_Climbing_Stairs/solution.cpp)
+
