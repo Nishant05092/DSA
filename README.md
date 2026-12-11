@@ -327,3 +327,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Easy
 - **Solution:** [`solution.cpp`](solutions/046_Climbing_Stairs/solution.cpp)
 
+
+## 2026-12-11 — #47 House Robber
+
+- **Topic:** Dynamic Programming
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/047_House_Robber/solution.cpp)
+
