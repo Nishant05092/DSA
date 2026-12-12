@@ -334,3 +334,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/047_House_Robber/solution.cpp)
 
+
+## 2026-12-12 — #48 Unique Paths
+
+- **Topic:** Dynamic Programming / Matrix
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/048_Unique_Paths/solution.cpp)
+
