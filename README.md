@@ -341,3 +341,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/048_Unique_Paths/solution.cpp)
 
+
+## 2026-12-13 — #49 Combination Sum
+
+- **Topic:** Backtracking
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/049_Combination_Sum/solution.cpp)
+
