@@ -355,3 +355,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/050_Subsets/solution.cpp)
 
+
+## 2026-12-15 — #51 Permutations
+
+- **Topic:** Backtracking
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/051_Permutations/solution.cpp)
+
