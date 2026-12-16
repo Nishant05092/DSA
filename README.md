@@ -362,3 +362,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/051_Permutations/solution.cpp)
 
+
+## 2026-12-16 — #52 Word Search
+
+- **Topic:** Backtracking / Matrix
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/052_Word_Search/solution.cpp)
+
