@@ -369,3 +369,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/052_Word_Search/solution.cpp)
 
+
+## 2026-12-17 — #53 Number of Islands
+
+- **Topic:** Graph / DFS / BFS
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/053_Number_of_Islands/solution.cpp)
+
