@@ -376,3 +376,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/053_Number_of_Islands/solution.cpp)
 
+
+## 2026-12-18 — #54 Clone Graph
+
+- **Topic:** Graph / Hashing
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/054_Clone_Graph/solution.cpp)
+
