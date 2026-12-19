@@ -383,3 +383,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/054_Clone_Graph/solution.cpp)
 
+
+## 2026-12-19 — #55 Course Schedule
+
+- **Topic:** Graph / Topological Sort
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/055_Course_Schedule/solution.cpp)
+
