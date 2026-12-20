@@ -390,3 +390,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/055_Course_Schedule/solution.cpp)
 
+
+## 2026-12-20 — #56 Graph Valid Tree
+
+- **Topic:** Graph / DFS / DSU
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/056_Graph_Valid_Tree/solution.cpp)
+
