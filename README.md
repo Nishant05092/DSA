@@ -397,3 +397,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/056_Graph_Valid_Tree/solution.cpp)
 
+
+## 2026-12-21 — #57 Network Delay Time
+
+- **Topic:** Graph / Dijkstra
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/057_Network_Delay_Time/solution.cpp)
+
