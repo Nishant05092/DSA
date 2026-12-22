@@ -404,3 +404,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/057_Network_Delay_Time/solution.cpp)
 
+
+## 2026-12-22 — #58 Kth Largest Element in an Array
+
+- **Topic:** Heap / Quickselect
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/058_Kth_Largest_Element_in_an_Array/solution.cpp)
+
