@@ -411,3 +411,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Medium
 - **Solution:** [`solution.cpp`](solutions/058_Kth_Largest_Element_in_an_Array/solution.cpp)
 
+
+## 2026-12-23 — #59 Median of Two Sorted Arrays
+
+- **Topic:** Binary Search
+- **Difficulty:** Hard
+- **Solution:** [`solution.cpp`](solutions/059_Median_of_Two_Sorted_Arrays/solution.cpp)
+
