@@ -418,3 +418,10 @@ Every day, one DSA problem is automatically added...
 - **Difficulty:** Hard
 - **Solution:** [`solution.cpp`](solutions/059_Median_of_Two_Sorted_Arrays/solution.cpp)
 
+
+## 2026-12-24 — #60 LRU Cache
+
+- **Topic:** Design / Hashing / Doubly Linked List
+- **Difficulty:** Medium
+- **Solution:** [`solution.cpp`](solutions/060_LRU_Cache/solution.cpp)
+
